@@ -1,0 +1,176 @@
+$bg: #0b1220;
+$panel: rgba(255, 255, 255, 0.06);
+$text: rgba(255, 255, 255, 0.92);
+$muted: rgba(255, 255, 255, 0.68);
+$border: rgba(255, 255, 255, 0.12);
+$brand: #7c3aed;
+$ok: #22c55e;
+$warn: #f59e0b;
+
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  background: radial-gradient(900px 600px at 20% 10%, rgba(124, 58, 237, 0.22), transparent 55%),
+              radial-gradient(900px 600px at 80% 0%, rgba(34, 197, 94, 0.16), transparent 50%),
+              $bg;
+  color: $text;
+  line-height: 1.45;
+}
+
+a { color: inherit; }
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, $brand, #06b6d4);
+  box-shadow: 0 10px 30px rgba(124, 58, 237, 0.35);
+}
+
+.brand strong {
+  font-size: 16px;
+}
+
+.navlinks {
+  display: flex;
+  gap: 14px;
+  font-size: 14px;
+  color: $muted;
+}
+
+.navlinks a {
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.navlinks a:hover {
+  border-bottom-color: $border;
+  color: $text;
+}
+
+.hero {
+  padding: 22px;
+  border: 1px solid $border;
+  background: $panel;
+  border-radius: 18px;
+}
+
+h1 { font-size: 28px; margin: 0 0 10px; }
+
+p { margin: 0 0 12px; color: $muted; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.card {
+  border: 1px solid $border;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.card h2 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.small { font-size: 13px; color: $muted; }
+
+.btnrow { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid $border;
+  background: rgba(255, 255, 255, 0.06);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, $brand, #2563eb);
+  border-color: transparent;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  transition: transform 120ms ease;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  border: 1px solid $border;
+  color: $muted;
+}
+
+.badge.ok { color: $ok; border-color: rgba(34, 197, 94, 0.35); }
+.badge.warn { color: $warn; border-color: rgba(245, 158, 11, 0.35); }
+
+.form {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid $border;
+  background: rgba(0, 0, 0, 0.18);
+  color: $text;
+}
+
+textarea { min-height: 110px; resize: vertical; }
+
+.footer {
+  margin-top: 18px;
+  color: $muted;
+  font-size: 13px;
+}
+
+.hr {
+  height: 1px;
+  background: $border;
+  margin: 16px 0;
+}

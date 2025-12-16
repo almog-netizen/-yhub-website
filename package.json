@@ -1,0 +1,20 @@
+{
+  "name": "yhub-me-site",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "node src/server.js",
+    "build:css": "sass styles/main.scss public/main.css --style=compressed",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "sass": "^1.81.0"
+  }
+}
